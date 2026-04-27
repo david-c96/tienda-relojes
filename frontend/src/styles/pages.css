@@ -1,0 +1,262 @@
+.hero {
+  padding: 4.5rem 0 5rem;
+}
+
+.hero__grid,
+.story-grid,
+.catalog-layout,
+.product-layout,
+.cart-page,
+.checkout-page {
+  display: grid;
+  gap: 2rem;
+}
+
+.hero__grid,
+.product-layout {
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 6vw, 5.6rem);
+  max-width: 12ch;
+}
+
+.hero__description {
+  max-width: 620px;
+  font-size: 1.05rem;
+}
+
+.hero__highlights {
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero__highlights div {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 160px;
+}
+
+.hero__highlights strong {
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+}
+
+.hero__highlights span {
+  color: var(--text-muted);
+}
+
+.hero__visual {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-watch-card {
+  position: relative;
+  width: min(440px, 100%);
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.hero-watch-card::before {
+  content: "";
+  position: absolute;
+  inset: -20% auto auto 55%;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(198, 169, 107, 0.34), transparent 66%);
+}
+
+.hero-watch-card img {
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 24px;
+}
+
+.hero-watch-card__label {
+  position: absolute;
+  left: 2rem;
+  right: 2rem;
+  bottom: 2rem;
+  padding: 1rem 1.2rem;
+  border-radius: 20px;
+  background: rgba(10, 12, 17, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+}
+
+.hero-watch-card__label p,
+.hero-watch-card__label span {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.hero-watch-card__label strong {
+  display: block;
+  margin: 0.35rem 0;
+  font-family: Georgia, serif;
+}
+
+.story-grid,
+.catalog-layout,
+.cart-page,
+.checkout-page {
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+.story-cards {
+  display: grid;
+  gap: 1rem;
+}
+
+.story-cards article,
+.services article {
+  padding: 1.5rem;
+}
+
+.story-cards span {
+  color: var(--accent-strong);
+  font-size: 0.9rem;
+}
+
+.services__grid {
+  gap: 1rem;
+}
+
+.services article {
+  flex: 1;
+}
+
+.services p,
+.services span {
+  margin: 0;
+}
+
+.page-banner {
+  width: var(--container);
+  margin: 2rem auto 0;
+  padding: 2rem;
+}
+
+.catalog-results {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.catalog-results__bar {
+  justify-content: space-between;
+  align-items: center;
+}
+
+.catalog-results__bar p {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.product-summary {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.product-summary h1 {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+}
+
+.product-summary__stats {
+  flex-wrap: wrap;
+}
+
+.product-summary__stats div {
+  min-width: 180px;
+  padding: 1rem 1.1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.product-summary__stats span {
+  display: block;
+  color: var(--text-subtle);
+  margin-bottom: 0.45rem;
+}
+
+.cart-page,
+.checkout-page {
+  align-items: start;
+}
+
+.order-summary {
+  position: sticky;
+  top: 106px;
+  display: grid;
+  gap: 1rem;
+}
+
+.checkout-form {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.checkout-form small {
+  color: var(--danger);
+}
+
+.empty-state--large {
+  min-height: 260px;
+  display: grid;
+  place-content: center;
+  gap: 0.75rem;
+}
+
+@media (max-width: 1024px) {
+  .hero__grid,
+  .story-grid,
+  .catalog-layout,
+  .product-layout,
+  .cart-page,
+  .checkout-page {
+    grid-template-columns: 1fr;
+  }
+
+  .services__grid {
+    flex-direction: column;
+  }
+
+  .order-summary,
+  .filters {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 3rem;
+  }
+
+  .hero h1 {
+    max-width: none;
+  }
+
+  .page-banner {
+    width: var(--container);
+    padding: 1.4rem;
+  }
+
+  .catalog-results__bar,
+  .product-summary__buybox {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

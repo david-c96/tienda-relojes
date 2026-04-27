@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.vite/
+
+# Build outputs
+dist/
+bin/
+obj/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.mdf
+*.ldf
+
+# Environment
+.env
+.env.local

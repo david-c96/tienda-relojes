@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ChronosAtelier.Api/ChronosAtelier.Api.csproj" />
+    <Project Path="src/ChronosAtelier.Application/ChronosAtelier.Application.csproj" />
+    <Project Path="src/ChronosAtelier.Domain/ChronosAtelier.Domain.csproj" />
+    <Project Path="src/ChronosAtelier.Infrastructure/ChronosAtelier.Infrastructure.csproj" />
+  </Folder>
+</Solution>
