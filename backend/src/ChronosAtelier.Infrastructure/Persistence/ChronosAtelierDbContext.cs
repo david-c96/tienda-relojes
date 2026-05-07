@@ -13,6 +13,8 @@ public sealed class ChronosAtelierDbContext(DbContextOptions<ChronosAtelierDbCon
 
     public DbSet<OrderItem> OrderItems => Set<OrderItem>();
 
+    public DbSet<Image> Images => Set<Image>();
+
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.ApplyConfigurationsFromAssembly(typeof(ChronosAtelierDbContext).Assembly);

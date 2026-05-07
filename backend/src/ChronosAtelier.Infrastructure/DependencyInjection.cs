@@ -1,6 +1,8 @@
 using ChronosAtelier.Application.Abstractions.Persistence;
+using ChronosAtelier.Application.Abstractions.Services;
 using ChronosAtelier.Infrastructure.Persistence;
 using ChronosAtelier.Infrastructure.Persistence.Repositories;
+using ChronosAtelier.Infrastructure.Storage;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -19,6 +21,8 @@ public static class DependencyInjection
 
         services.AddScoped<IWatchRepository, WatchRepository>();
         services.AddScoped<IOrderRepository, OrderRepository>();
+        services.AddScoped<IImageRepository, ImageRepository>();
+        services.AddScoped<IFileStorageService, LocalFileStorageService>();
         return services;
     }
 }
